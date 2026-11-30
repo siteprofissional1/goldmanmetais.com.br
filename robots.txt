@@ -1,0 +1,31 @@
+# robots.txt — Goldman Metais (https://goldmanmetais.com.br/)
+# Diretivas para mecanismos de busca tradicionais e sistemas de recuperação de informações (RAG / AI Search)
+
+User-agent: *
+Allow: /
+Disallow: /index-antigo/
+Disallow: /teste-lp-nova/
+
+# Mecanismos de busca e sistemas de respostas generativas (Recuperação de Informações / Search)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://goldmanmetais.com.br/sitemap.xml
